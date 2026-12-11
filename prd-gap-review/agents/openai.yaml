@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD 产品与测试查漏"
+  short_description: "从用户体验、产品规则和测试覆盖三个角度审查 PRD 并找出待补项"
+  default_prompt: "用 $prd-gap-review 审查这份 PRD，指出用户体验和产品规则缺口，并给出补测场景。"
